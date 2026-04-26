@@ -1,6 +1,6 @@
 # Hello! I'm Rafael Rosseto!
 
-- Software developer intern @ [SAP](https://github.com/SAP)
+- Software developer @ [SAP](https://github.com/SAP)
 - Computer Science @ Unisinos
 - He/Him
 ##
