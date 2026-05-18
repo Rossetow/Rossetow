@@ -6,8 +6,8 @@
 ##
 
 <div>
-  <img height="200em" src="https://github-readme-stats.vercel.app/api?username=Rossetow&show_icons=true&rank_icon=github&theme=codeSTACKr"> 
-  <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rossetow&hide=html,jupyter%20notebook,java,kotlin&layout=donut&theme=codeSTACKr">
+  <img height="200em" src="https://kayan-github-profile-projects-featu.vercel.app/api?username=Rossetow&show_icons=true&rank_icon=github&theme=codeSTACKr"> 
+  <img height="200em" src="https://kayan-github-profile-projects-featu.vercel.app//api/top-langs/?username=Rossetow&hide=html,jupyter%20notebook,java,kotlin&layout=donut&theme=codeSTACKr">
 </div>
 
 ##
@@ -15,13 +15,13 @@
 ### Languages 💻
 <div style="display: inline_block">
 
-  <img align="center" alt="go" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg">-
-  <img align="center" alt="java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">-
-  <img align="center" alt="docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">-
+  <img align="center" alt="go" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg"> -
+  <img align="center" alt="java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"> -
+  <img align="center" alt="docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"> -
   <img align="center" alt="kubernetes" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg">
-  <img align="center" alt="mysql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg">-
-  <img align="center" alt="git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  
+  <img align="center" alt="mysql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg"> -
+  <img align="center" alt="git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"> -
+  <img align="center" alt="graphql" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/graphql/graphql-plain.svg">  
 </div>
 
 ##
