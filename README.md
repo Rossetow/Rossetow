@@ -1,6 +1,6 @@
 # Hello! I'm Rafael Rosseto!
 
-- Software developer @ [SAP](https://github.com/SAP)
+- Backend Cloud Software Developer @ [SAP](https://github.com/SAP)
 - Computer Science @ Unisinos
 - He/Him
 ##
@@ -12,18 +12,10 @@
 
 ##
 
-### Languages 💻
 <div style="display: inline_block">
-
-  <img align="center" alt="go" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg"> -
-  <img align="center" alt="java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"> -
-  <img align="center" alt="java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> -
-  <img align="center" alt="java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"> -
-  <img align="center" alt="docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"> -
-  <img align="center" alt="kubernetes" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg">
-  <img align="center" alt="mysql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg"> -
-  <img align="center" alt="git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"> -
-  <img align="center" alt="graphql" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/graphql/graphql-plain.svg">  
+  
+  [![Tools](https://skillicons.dev/icons?i=go,docker,kubernetes,prometheus,git,github,idea&theme=dark)](https://skillicons.dev)
+  
 </div>
 
 ##
